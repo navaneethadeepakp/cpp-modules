@@ -8,3 +8,4 @@ CPP Modules — Each module is a set of exercises on one area of the language.
 * CPP05 - repetition and exceptions (try / throw / catch, custom exception classes)
 * CPP06 - C++ casts (static_cast, dynamic_cast, reinterpret_cast)
 * CPP07 - C++ templates (function templates, class templates, generic programming)
+* CPP08 - templated containers, iterators, algorithms (STL containers, container adapters)
